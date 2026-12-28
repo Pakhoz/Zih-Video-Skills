@@ -19,6 +19,8 @@
 
 ## 验收
 
+先用工作目录的虚拟环境运行 `python -B verify.py --out "新的验收目录"`，若技能安装位置不同，加 `--skills "技能根目录"`。脚本自动测试下列本地流程，结果保存在新建子目录，详细日志见 log。它只检查 Whisper 导入，还须单独测试模型和 Remotion、剪映、EGO。已固定 PyAV 16.0.1 和 faster-whisper 1.2.1，避免 PyAV 19.1.0 读取媒体失败。若 npm.cmd 报找不到 npm-cli.js，先修复 Node LTS 安装或使用指向已验证 npm-cli.js 和 npx-cli.js 的临时启动脚本，确认 npm 和 npx 均能输出版本后重试。
+
 使用工作目录 .venv 下的 Python，Windows 在 Scripts，macOS 在 bin。下列命令中的脚本位于已安装的 zih-edit/scripts。测试输出放到新的临时目录。
 
 - 核对 5 个 SKILL.md 和脚本。运行 python studio.py 查看参数表，逐个入口测试 --help。运行 python environment_check.py 实测硬件编码。
