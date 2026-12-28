@@ -3,7 +3,7 @@ moviepy
 imageio
 imageio-ffmpeg
 ffmpeg-python
-av
+av==16.0.1
 scenedetect
 Pillow
 numpy
@@ -17,7 +17,7 @@ librosa
 soundfile
 pyloudnorm
 noisereduce
-faster-whisper
+faster-whisper==1.2.1
 pysrt
 srt
 pysubs2
